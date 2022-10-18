@@ -1,5 +1,4 @@
 /script
-.env
 .DS_Store
 package-lock.json
 truffle-config.js
@@ -13,7 +12,7 @@ cache
 artifacts
 
 #VSCode
-.vscode/settings.json
 
 
 
+config.bat
